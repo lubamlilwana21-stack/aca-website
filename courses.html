@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - ACA Bio Acad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="loader"><div class="spinner"></div></div>
+
+    <header id="header">
+        <a href="index.html" class="logo"><i class="fa-solid fa-dna"></i>ACA Bio Acad</a>
+        <nav id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html" class="active">Course</a>
+            <a href="games.html">Biology Games</a>
+            <a href="papers.html">Past Exam Papers</a>
+            <a href="textbooks.html">Textbooks</a>
+            <button class="theme-toggle" id="theme-switcher" aria-label="Switch Design Skin"><i class="fa-solid fa-moon"></i></button>
+        </nav>
+        <div class="menu-btn" id="mobile-hamburger" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></div>
+    </header>
+
+    <section class="courses-hero">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+        <div class="courses-icon-lg"><i class="fa-solid fa-book-open-reader"></i></div>
+        <h1>Choose a Topic</h1>
+        <p>Pick any of the thirteen compulsory topics to start studying — jump around in any order, there's no fixed sequence.</p>
+        <div class="syllabus-badge">ZIMSEC Forms 5–6 Biology Syllabus</div>
+    </section>
+
+    <main class="courses-main">
+
+        <div class="quick-jump">
+            <div class="qj-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="qj-text">
+                <h4>Know what you're after?</h4>
+                <p>Jump straight to a topic without scrolling.</p>
+            </div>
+            <div class="quick-jump-row">
+                <select id="topic-select" aria-label="Choose a topic">
+                    <option value="" selected disabled>Select a topic…</option>
+                    <option value="cell-structure-and-function.html">1. Cell Structure and Function</option>
+                    <option value="biological-molecules-and-water.html">2. Biological Molecules and Water</option>
+                    <option value="cell-and-nuclear-division.html">3. Cell and Nuclear Division</option>
+                    <option value="genetic-control.html">4. Genetic Control</option>
+                    <option value="gene-technology.html">5. Gene Technology</option>
+                    <option value="inherited-change-and-evolution.html">6. Inherited Change and Evolution</option>
+                    <option value="energetics.html">7. Energetics</option>
+                    <option value="transport-systems.html">8. Transport Systems</option>
+                    <option value="nervous-control.html">9. Nervous Control</option>
+                    <option value="sexual-reproduction.html">10. Sexual Reproduction</option>
+                    <option value="ecology.html">11. Ecology</option>
+                    <option value="biodiversity.html">12. Biodiversity</option>
+                    <option value="human-health-and-disease.html">13. Human Health and Disease</option>
+                </select>
+                <button type="button" id="topic-go" disabled>Go <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <div class="section-heading">
+            <h2>All 13 Topics</h2>
+            <p>The full Forms 5–6 syllabus, broken into bite-sized lessons with diagrams, key terms and practice questions.</p>
+        </div>
+
+        <div class="topics-grid">
+            <a href="cell-structure-and-function.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">1</div>
+                    <div>
+                        <h3>Cell Structure and Function</h3>
+                        <div class="t-tag">Topic 6.1</div>
+                    </div>
+                </div>
+                <p>Microscopy, plant and animal cells, organelles, eukaryotic vs prokaryotic cells, movement of substances.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="biological-molecules-and-water.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">2</div>
+                    <div>
+                        <h3>Biological Molecules and Water</h3>
+                        <div class="t-tag">Topic 6.2</div>
+                    </div>
+                </div>
+                <p>Carbohydrates, lipids, proteins and the properties and biological roles of water.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="cell-and-nuclear-division.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">3</div>
+                    <div>
+                        <h3>Cell and Nuclear Division</h3>
+                        <div class="t-tag">Topic 6.3</div>
+                    </div>
+                </div>
+                <p>The cell cycle, mitosis and meiosis, and how they compare.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="genetic-control.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">4</div>
+                    <div>
+                        <h3>Genetic Control</h3>
+                        <div class="t-tag">Topic 6.4</div>
+                    </div>
+                </div>
+                <p>Nucleic acids, DNA structure and replication, and protein synthesis.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="gene-technology.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">5</div>
+                    <div>
+                        <h3>Gene Technology</h3>
+                        <div class="t-tag">Topic 6.5</div>
+                    </div>
+                </div>
+                <p>Insulin production, genetic screening and fingerprinting, gene therapy, and its benefits, hazards and ethics.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="inherited-change-and-evolution.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">6</div>
+                    <div>
+                        <h3>Inherited Change and Evolution</h3>
+                        <div class="t-tag">Topic 6.6</div>
+                    </div>
+                </div>
+                <p>The nature of the gene, monohybrid and dihybrid crosses, natural and artificial selection.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="energetics.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">7</div>
+                    <div>
+                        <h3>Energetics</h3>
+                        <div class="t-tag">Topic 6.7</div>
+                    </div>
+                </div>
+                <p>ATP structure and synthesis, photosynthesis, and respiration.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="transport-systems.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">8</div>
+                    <div>
+                        <h3>Transport Systems</h3>
+                        <div class="t-tag">Topic 6.8</div>
+                    </div>
+                </div>
+                <p>Transport structures and mechanisms in plants, and the mammalian circulatory system.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="nervous-control.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">9</div>
+                    <div>
+                        <h3>Nervous Control</h3>
+                        <div class="t-tag">Topic 6.9</div>
+                    </div>
+                </div>
+                <p>The need for communication, action potentials, and the cholinergic synapse.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="sexual-reproduction.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">10</div>
+                    <div>
+                        <h3>Sexual Reproduction</h3>
+                        <div class="t-tag">Topic 6.10</div>
+                    </div>
+                </div>
+                <p>Sexual reproduction in plants and in humans.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="ecology.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">11</div>
+                    <div>
+                        <h3>Ecology</h3>
+                        <div class="t-tag">Topic 6.11</div>
+                    </div>
+                </div>
+                <p>Levels of ecological organisation, the nitrogen cycle, conservation and anthropogenic impact on ecosystems.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="biodiversity.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">12</div>
+                    <div>
+                        <h3>Biodiversity</h3>
+                        <div class="t-tag">Topic 6.12</div>
+                    </div>
+                </div>
+                <p>Classification and the importance of biodiversity.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="human-health-and-disease.html" class="topic-card">
+                <div class="t-top">
+                    <div class="t-num">13</div>
+                    <div>
+                        <h3>Human Health and Disease</h3>
+                        <div class="t-tag">Topic 6.13</div>
+                    </div>
+                </div>
+                <p>Drug and substance abuse, the global distribution of diseases, and immunity.</p>
+                <div class="t-go">Start topic <i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+        </div>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

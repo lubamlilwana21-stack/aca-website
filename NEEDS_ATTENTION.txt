@@ -1,0 +1,27 @@
+Before this site is ready to go live, a few things still need doing:
+
+1. MISSING PAGES — not built yet, referenced by nothing critical right now:
+   - index.html   (homepage — nav currently points here)
+   - about.html
+   - contact.html
+   - login.html
+   - dashboard.html
+   Until index.html exists, visitors going to your bare domain (e.g. acabioacad.com)
+   will get a 404 unless your host is configured to show courses.html instead.
+
+2. NAV LINKS STILL PENDING PAGES — the header nav on every page also links to:
+   - games.html
+   - papers.html
+   - textbooks.html
+   These aren't built yet either.
+
+3. FAVICON — favicon.ico is not included. Add a small square icon file named
+   favicon.ico to this folder, and add this line inside <head> on every page:
+   <link rel="icon" href="favicon.ico">
+
+4. SITEMAP / ROBOTS — sitemap.xml and robots.txt use a placeholder domain
+   (https://www.example.com). Once you know your real domain, replace every
+   occurrence of example.com with it.
+
+5. IMAGES/VIDEOS — the images/ and videos/ folders are currently empty
+   (just placeholder README.txt files) since no real assets have been supplied yet.
